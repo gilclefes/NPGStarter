@@ -1,0 +1,16 @@
+{
+  "name": "checkduty-mini",
+  "version": "1.0.0",
+  "description": "Next Path Ghana Session 21 starter: a tiny staff-roster API to extend and deploy",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
