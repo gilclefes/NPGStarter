@@ -45,6 +45,11 @@ app.get('/staff', (req, res) => {
 // otherwise grab "/staff/count" and treat "count" as an id.
 // ------------------------------------------------------------
 
+// Ticket 0: on-duty list
+app.get('/staff/onduty', (req, res) => {
+  res.json(staff.filter(s => s.onDuty));
+});
+
 app.get('/staff/:id', (req, res) => {
   const person = staff.find(s => s.id === Number(req.params.id));
   if (!person) {
