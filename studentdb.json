@@ -1,0 +1,11 @@
+{
+    "student":[{
+        "name": "",
+        "age": 0,
+        "grade": ""
+    }],
+    "classes":[{
+        "name": "",
+        "teacher": ""
+    }   ]
+}
