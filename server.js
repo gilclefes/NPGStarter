@@ -50,19 +50,19 @@ app.get("/staff/onduty", (req, res) => {
   res.json(staff.filter((s) => s.onDuty));
 });
 
+app.get("/staffs/count", (req, res) => {
+  res.json({
+    total: staff.length,
+    onDuty: staff.filter((s) => s.onDuty).length,
+  });
+});
+
 app.get("/staff/:id", (req, res) => {
   const person = staff.find((s) => s.id === Number(req.params.id));
   if (!person) {
     return res.status(404).json({ error: "Staff member not found" });
   }
   res.json(person);
-});
-
-app.get("/staff/count", (req, res) => {
-  res.json({
-    total: staff.length,
-    onDuty: staff.filter((s) => s.onDuty).length,
-  });
 });
 
 app.listen(PORT, () => {
